@@ -1,7 +1,7 @@
 import math
 import json
 from utils import read_jsonl
-from indexer import tokenize
+from custom_crawler.indexer import tokenize
 
 # CONFIG
 INDEX_FILE = "data/index.jsonl"

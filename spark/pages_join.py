@@ -3,7 +3,7 @@ import glob
 import json
 import shutil
 from pyspark.sql import SparkSession
-from wiki_parser import normalize_title
+from spark.wiki_parser import normalize_title
 
 spark = (SparkSession.builder
          .master("local[8]")

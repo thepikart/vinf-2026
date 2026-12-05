@@ -4,7 +4,7 @@ import json
 import shutil
 from pyspark.sql import SparkSession
 from utils import read_jsonl
-from wiki_parser import normalize_title
+from spark.wiki_parser import normalize_title
 
 spark = (SparkSession.builder
          .master("local[8]")
@@ -21,7 +21,7 @@ SPARK_WIKI_FILE = "data/spark/wiki.jsonl"
 
 
 def extract_wiki(record):
-  import wiki_parser
+  import spark.wiki_parser as wiki_parser
 
   start = record.find("<page>")
   if start < 0:

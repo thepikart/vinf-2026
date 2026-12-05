@@ -16,7 +16,7 @@ SPARK_PAGES_DIR = "data/spark/podcasts"
 SPARK_PAGES_FILE = "data/spark/podcasts.jsonl"
 
 def extract_page(row):
-  import extractor
+  import custom_crawler.extractor as extractor
   from utils import podcast_id
 
   url, path, fetched_at = row

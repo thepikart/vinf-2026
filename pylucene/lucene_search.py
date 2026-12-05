@@ -7,7 +7,7 @@ from org.apache.lucene.store import FSDirectory
 from org.apache.lucene.search import IndexSearcher, BooleanQuery, BooleanClause, MatchAllDocsQuery
 from org.apache.lucene.queryparser.classic import MultiFieldQueryParser, QueryParserBase
 from org.apache.lucene.document import IntPoint, DoublePoint
-from search import parse_input, parse_number_filter
+from custom_crawler.search import parse_input, parse_number_filter
 
 LUCENE_DIR = "data/lucene_index"
 JOINED_FILE = "data/spark/podcasts_wiki.jsonl"

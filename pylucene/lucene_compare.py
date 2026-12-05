@@ -7,8 +7,8 @@ from org.apache.lucene.store import FSDirectory
 from org.apache.lucene.search import IndexSearcher
 from org.apache.lucene.queryparser.classic import MultiFieldQueryParser
 
-import search as old
-import lucene_search as new
+import custom_crawler.search as old
+import pylucene.lucene_search as new
 
 QUERIES = [
   "true crime",

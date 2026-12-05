@@ -1,7 +1,7 @@
 import re
 import unicodedata
 
-from extractor import clean_html
+from custom_crawler.extractor import clean_html
 from utils import unescape_html
 
 IGNORED_FIELDS = {
